@@ -1,0 +1,222 @@
+/* Game Layout */
+.game-wrapper {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.game-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+/* Scoreboard */
+.scoreboard {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.score-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 16px 12px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.rounds-card {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+}
+
+.score-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text);
+}
+
+.score-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-h);
+  line-height: 1;
+}
+
+.rounds-card .score-number {
+  color: var(--accent);
+}
+
+/* Streak Bar */
+.streak-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.streak-divider {
+  color: var(--border);
+}
+
+.streak-item strong {
+  color: var(--text-h);
+}
+
+/* Choice Buttons */
+.choices-section {
+  width: 100%;
+  text-align: center;
+}
+
+.choices-label {
+  font-size: 0.875rem;
+  color: var(--text);
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.choices {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.choice-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 24px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+  color: var(--text-h);
+}
+
+.choice-btn:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.choice-btn.selected {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.choice-emoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.choice-name {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Result Section */
+.result-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.matchup {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.matchup-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 90px;
+}
+
+.matchup-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text);
+}
+
+.matchup-emoji {
+  font-size: 2.5rem;
+  line-height: 1;
+  margin: 4px 0;
+}
+
+.matchup-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.vs-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--border);
+  padding: 4px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.1em;
+}
+
+.result-badge {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 8px;
+}
+
+.result-win  { background: rgba(34, 197, 94, 0.15);  color: #16a34a; }
+.result-lose { background: rgba(239, 68, 68, 0.15);   color: #dc2626; }
+.result-tie  { background: rgba(234, 179, 8, 0.15);   color: #ca8a04; }
+
+/* Reset Button */
+.reset-btn {
+  padding: 10px 28px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.reset-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  color: var(--accent);
+}
